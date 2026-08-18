@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: a8d1dc7096e0c334f830c27998a9ff99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1632077683150559789
+    second: Wall 01 LRTB-64
+  - first:
+      213: 9209488192886729919
+    second: Wall 02 LRTB-64
+  - first:
+      213: 8677471416347873637
+    second: Wall 03 LR-256 TB-64
+  - first:
+      213: 2104209075111369103
+    second: Briks 01 TB-64
+  - first:
+      213: 3972484555863512645
+    second: Briks 02 TB-64
+  - first:
+      213: -2551243403476327703
+    second: Briks 03 TB-256
+  - first:
+      213: 353177619474058052
+    second: Shadow 01
+  - first:
+      213: 206450576787650826
+    second: Wall 04 LRTB-64
+  - first:
+      213: -7387563040107032449
+    second: Wall 12 LRTD-64
+  - first:
+      213: 6472559063074669014
+    second: Platform 01 LR-128
+  - first:
+      213: 379768080397246835
+    second: Wall 05 LRTB-64
+  - first:
+      213: -4584310356759110113
+    second: Beam 04 LR-64
+  - first:
+      213: -6498553289403440261
+    second: Roof 05 LR-640
+  - first:
+      213: -8073244040888276996
+    second: Wall 06 LRTB-64
+  - first:
+      213: -7245170741062201929
+    second: Wall 09 LRTB-64
+  - first:
+      213: -1347938168359701866
+    second: Platform 02 LR-256
+  - first:
+      213: 4151194727582515552
+    second: Platform 04 LR-128
+  - first:
+      213: -6587635207050377007
+    second: Platform 03 LR-256
+  - first:
+      213: -317810381165318851
+    second: Platform 05 LR-96-224
+  - first:
+      213: -930947206743342105
+    second: Beam 02 LR-128
+  - first:
+      213: 8168134097532287733
+    second: Platform 06 LR-256
+  - first:
+      213: -1886687909548907791
+    second: Wall 07 LRTB-64
+  - first:
+      213: -7224073828889364849
+    second: Wall 10 LRTB-64
+  - first:
+      213: -1125989731673218134
+    second: Beam 01 LR-64
+  - first:
+      213: 5025233773856918371
+    second: Roof 01 LR-256
+  - first:
+      213: 2994748346946484179
+    second: Wall 08 LRTB-64
+  - first:
+      213: 6365125908849038642
+    second: Wall 11 LRTB-64
+  - first:
+      213: -3514005641740390922
+    second: Roof 02 LR-256
+  - first:
+      213: 971956440153438114
+    second: Roof 03 LR-640
+  - first:
+      213: 3614197129089120354
+    second: Roof 09 TB-64
+  - first:
+      213: 6773220476028543216
+    second: Roof 08 TB-64
+  - first:
+      213: -7084171748431892816
+    second: Briks 04 TB-64-128-256
+  - first:
+      213: -78045555191606972
+    second: Platform 08 LR-64 TB-32
+  - first:
+      213: 5102280993158097463
+    second: Platform 07 LR-128
+  - first:
+      213: -1830143507499944487
+    second: Beam 03 LR-64
+  - first:
+      213: -5298312847823041094
+    second: Roof 07 TB-64
+  - first:
+      213: -6220080367504489031
+    second: Roof 06 TB-64
+  - first:
+      213: 8159518565369664752
+    second: Roof 04 LR-256
+  - first:
+      213: 1165001838234060676
+    second: Bricks Block 01 LRTB-64
+  - first:
+      213: 8204433636714368875
+    second: Bricks Block 02 LRTB-64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2944
+        width: 1152
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e51e7b1c83ee8cc459420e14360ada74
+      internalID: 1325706036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_1
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2944
+        width: 1152
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0915bac65bd0a4b893b91997dc9e89
+      internalID: 1127424877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_2
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 2944
+        width: 1152
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ff08d4fa89cc649805830fc79fa238
+      internalID: -895391475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_3
+      rect:
+        serializedVersion: 2
+        x: 3486
+        y: 2944
+        width: 128
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a3fcbc45b5be14b964f92192e36801
+      internalID: 1661368102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_4
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 2944
+        width: 128
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c05d1d3e60bb514e90bc86d1e70ad22
+      internalID: 101737863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_5
+      rect:
+        serializedVersion: 2
+        x: 3762
+        y: 2944
+        width: 128
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ae114d33683b241a2b91965f1406ff
+      internalID: 1914855758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_6
+      rect:
+        serializedVersion: 2
+        x: 3900
+        y: 2944
+        width: 64
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513f7414b92206c4bab696a9db1ce200
+      internalID: 1603768104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_7
+      rect:
+        serializedVersion: 2
+        x: 3968
+        y: 3072
+        width: 128
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f34b248d5992a40a5481e3886ad240
+      internalID: 1839001275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2422
+        width: 1152
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034566fea0ac76c4a8e338ac690882f8
+      internalID: -1637949234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_9
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 1782
+        width: 1152
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c7313606ae9e44ebb935ce407a1aaf
+      internalID: -1776765532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_10
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 2444
+        width: 1664
+        height: 490
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b68f19e024708da449c4d5147164b178
+      internalID: -1298323794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1900
+        width: 1152
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f58c98b7ddfc5048b0908e9576646d9
+      internalID: -1260009921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_12
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 2074
+        width: 1664
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95f8543247230e143965a2ee84a04f08
+      internalID: 1800502174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1378
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df94453c523c65540b7ee8445d2f6c62
+      internalID: -1844960999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_14
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1378
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 815c9474b67588d419db0452cfc307c3
+      internalID: -732789230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_15
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1516
+        width: 1216
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f9f4af285842b4ea754554c2c6a5ff
+      internalID: 1152485061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_16
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 1552
+        width: 1280
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b42df11541af2498625def1d1b02c1
+      internalID: -1653815455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_17
+      rect:
+        serializedVersion: 2
+        x: 3924
+        y: 1378
+        width: 64
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6d1fd2c6567c845b9a3754ec6ce20f
+      internalID: -871465385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_18
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 1378
+        width: 64
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa57a0617e3796d4a8105a82540e0b63
+      internalID: 2071885514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 856
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd400a2f5ede5a34cb1c44ef51e577d3
+      internalID: -395346909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_20
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 856
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6572b8cce23ddf408f2940b3a5043df
+      internalID: -1354307415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_21
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1326
+        width: 1280
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cde0cb3a0c4d0c43bf60f16dd85b48c
+      internalID: 1187938645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_22
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 1117
+        width: 1280
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5761bb9bb6f48468f8f46bc5860e73
+      internalID: 551421715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_23
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 940
+        width: 1280
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864aae34294537940a2f38dc917752e2
+      internalID: 1224362515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_24
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 595
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad917f7ba0da076429bb7fad37618fbf
+      internalID: -1131588143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_25
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 927
+        width: 1024
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90d802a388074be438b8003b9e9882f7
+      internalID: 475428475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_26
+      rect:
+        serializedVersion: 2
+        x: 3924
+        y: 139
+        width: 64
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f67fa02fdfdd534fb574acf4301f3c9
+      internalID: 198501342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_27
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 139
+        width: 64
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81d485ca28aff148b780a49c03df465
+      internalID: -1055874939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 334
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed62dce2b54f1a468d4f3e82511913c
+      internalID: -1896552850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_29
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 334
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca084112f97c7f429f46e23fd748a36
+      internalID: -197968091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_30
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 778
+        width: 1152
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 007d8fe8a5d32c5419af1df7e57dd2ad
+      internalID: 102214905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_31
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 661
+        width: 1024
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605a9813889d6534094eeb58ff76dbce
+      internalID: -1349538567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_32
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 585
+        width: 1152
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19daf2de40afaaf48a4effd49777c007
+      internalID: -1846101072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_33
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 73
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01c9984f79bc7e42a3fb6eb56e32f54
+      internalID: -385039217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_34
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 139
+        width: 1024
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de6a3054d5d2be4d98da40d543c5b55
+      internalID: -779867860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 1024
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4786a8aeff08cff4e9f5495d5a43816a
+      internalID: 927275880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_36
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 0
+        width: 1024
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 125eb9c258c9ae94ebc55ebc6390f315
+      internalID: 1543441032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 1024
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77402b74cc764cc47a1569161fcac148
+      internalID: 371749757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_38
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 0
+        width: 1152
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aef6cadb8cf54a4fbeb1fa748ab613d
+      internalID: -973174247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Textures 01 (2DCP)_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 1024
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3a57a230543a445a98639cf8deee18
+      internalID: -148114968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Textures 01 (2DCP)_0: 1325706036
+      Textures 01 (2DCP)_1: 1127424877
+      Textures 01 (2DCP)_10: -1298323794
+      Textures 01 (2DCP)_11: -1260009921
+      Textures 01 (2DCP)_12: 1800502174
+      Textures 01 (2DCP)_13: -1844960999
+      Textures 01 (2DCP)_14: -732789230
+      Textures 01 (2DCP)_15: 1152485061
+      Textures 01 (2DCP)_16: -1653815455
+      Textures 01 (2DCP)_17: -871465385
+      Textures 01 (2DCP)_18: 2071885514
+      Textures 01 (2DCP)_19: -395346909
+      Textures 01 (2DCP)_2: -895391475
+      Textures 01 (2DCP)_20: -1354307415
+      Textures 01 (2DCP)_21: 1187938645
+      Textures 01 (2DCP)_22: 551421715
+      Textures 01 (2DCP)_23: 1224362515
+      Textures 01 (2DCP)_24: -1131588143
+      Textures 01 (2DCP)_25: 475428475
+      Textures 01 (2DCP)_26: 198501342
+      Textures 01 (2DCP)_27: -1055874939
+      Textures 01 (2DCP)_28: -1896552850
+      Textures 01 (2DCP)_29: -197968091
+      Textures 01 (2DCP)_3: 1661368102
+      Textures 01 (2DCP)_30: 102214905
+      Textures 01 (2DCP)_31: -1349538567
+      Textures 01 (2DCP)_32: -1846101072
+      Textures 01 (2DCP)_33: -385039217
+      Textures 01 (2DCP)_34: -779867860
+      Textures 01 (2DCP)_35: 927275880
+      Textures 01 (2DCP)_36: 1543441032
+      Textures 01 (2DCP)_37: 371749757
+      Textures 01 (2DCP)_38: -973174247
+      Textures 01 (2DCP)_39: -148114968
+      Textures 01 (2DCP)_4: 101737863
+      Textures 01 (2DCP)_5: 1914855758
+      Textures 01 (2DCP)_6: 1603768104
+      Textures 01 (2DCP)_7: 1839001275
+      Textures 01 (2DCP)_8: -1637949234
+      Textures 01 (2DCP)_9: -1776765532
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

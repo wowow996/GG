@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 243e82f50c556dd44bec57e29eb7a081, type: 3}
+  m_Name: Skill
+  m_EditorClassIdentifier: 
+  itemName: "\uC2A4\uD0AC:\uACE0\uC18D\uD68C\uC804"
+  itemDescription: "\uBE60\uB974\uAC8C  5\uBC14\uD034\uB97C \uB3CC\uB9AC\uB294 \uAE30\uC220\uB97C
+    \uC2B5\uB4DD\uD558\uAC8C \uD574\uC8FC\uB294 \uC2A4\uD0AC\uC774\uB2E4."
